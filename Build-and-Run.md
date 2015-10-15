@@ -1,7 +1,11 @@
+## Build
+
 User can build this repository easily with cabal:
 
+```
 > cabal configure
 > cabal build
+```
 
 ## Defined Flags
 
